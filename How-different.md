@@ -1,0 +1,2 @@
+RISC instruction set mostly deal with simple instructions that can finish in one clock cycle, to achieve this RISC architecture implemented with more general purpose registers(common for data and instructions).
+CISC instruction set deal with memory locations also, but RISC only deals with registers, hence instructions are unified and simple.
